@@ -1,7 +1,9 @@
 TransmuteIt has some commands for you to use!
 
 [] - Indicates a required argument.
+
 () - Optional Argument
+
 (x = y) - Optional argument where, if left blank, will fill it in as `y` instead.
  
 # `/transmute`
