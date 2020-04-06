@@ -1,4 +1,4 @@
-TransmuteIt has support for PlaceholderAPI placeholders! (As of 0.3.0 [UNRELEASED], or the latest build).
+TransmuteIt has support for PlaceholderAPI placeholders! (As of 0.3.0, or the latest build).
 To use with MVdWPlaceholderAPI, please do {placeholderapi_[placeholder without %%]}, such as `{placeholderapi_transmuteit_emc}`
 
 | Placeholder                       | What it do                                     |
